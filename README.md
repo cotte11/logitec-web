@@ -32,4 +32,15 @@ y entrar a `http://localhost:8811`.
    git push -u origin master
    ```
 3. En Vercel (o importando el repo desde v0), crear un nuevo proyecto apuntando a este repo. Al ser HTML estático con `index.html` en la raíz, Vercel lo detecta y despliega sin configuración adicional (framework preset: "Other").
-4. Apuntar el dominio (`logitec.ar` o el que esté vigente) al proyecto de Vercel desde el DNS.
+4. Apuntar el dominio (`www.logitec.com.ar`) al proyecto de Vercel desde el DNS.
+
+## Preview de la web nueva
+
+`preview/` contiene la web nueva completa (14 páginas, HTML/CSS/JS plano). Se sirve en `/preview/` (por ejemplo `https://<dominio>/preview/`) mientras la raíz sigue mostrando "en construcción". Es pública para quien tenga el link, pero con `noindex` (meta robots + header `X-Robots-Tag` en `vercel.json`) para que no se indexe.
+
+Los PDFs de Figma y las notas de trabajo se quedan en `landing page/` (no se publican).
+
+### Pasar a producción
+
+1. Mover el contenido de `preview/` a la raíz (reemplazando el `index.html` y `style.css` de "en construcción").
+2. Quitar `<meta name="robots" content="noindex, nofollow" />` de los HTML y la regla de headers de `vercel.json`.
