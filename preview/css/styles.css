@@ -205,7 +205,7 @@ button {
 }
 
 .nav__brand img {
-  height: 68px;
+  height: 92px;
   width: auto;
 }
 
@@ -806,7 +806,7 @@ button {
 }
 
 .footer__brand img {
-  height: 56px;
+  height: 150px;
   width: auto;
 }
 
@@ -851,6 +851,11 @@ button {
   .footer__inner {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .footer__links {
+    width: 100%;
+    gap: 14px 24px;
   }
 }
 
@@ -1353,5 +1358,16 @@ button {
 
   .js-reveal.is-visible {
     animation: none;
+  }
+}
+
+/* Logo sizes on small screens */
+@media (max-width: 860px) {
+  .nav__brand img {
+    height: 64px;
+  }
+
+  .footer__brand img {
+    height: 120px;
   }
 }
