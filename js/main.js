@@ -98,7 +98,7 @@ document.querySelectorAll(".faq-item").forEach((item) => {
 // Signup form (CUIT/CUIL + teléfono) — "Contactanos" opens WhatsApp with the
 // data prefilled instead of submitting to a backend (no CRM integration yet)
 const signupForm = document.querySelector("#signup-form");
-const WHATSAPP_NUMBER = "5490000000000"; // same placeholder as the site-wide WhatsApp button
+const WHATSAPP_NUMBER = "541128688328"; // same number as the site-wide WhatsApp button
 
 if (signupForm) {
   signupForm.addEventListener("submit", (event) => {
