@@ -1,6 +1,6 @@
 {
   "redirects": [
     { "source": "/preview", "destination": "/", "permanent": false },
-    { "source": "/preview/:path*", "destination": "/:path*", "permanent": false }
+    { "source": "/preview/:path(.*)", "destination": "/:path", "permanent": false }
   ]
 }
